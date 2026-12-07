@@ -1,0 +1,63 @@
+
+/* General page styling */
+:root { --primary-dark: #173b70; }
+body { background: #f6f8fc; color: #202b3c; }
+
+.hero-section {
+  padding: 76px 16px;
+  color: white;
+  background: linear-gradient(125deg, #0d6efd, #173b70);
+}
+
+.hero-section .lead { max-width: 620px; }
+
+.summary-card {
+  border: 0;
+  border-left: 4px solid #0d6efd;
+}
+
+.card {
+  border: 0;
+  border-radius: 14px;
+}
+
+.form-message {
+  min-height: 22px;
+  margin-bottom: 10px;
+  color: #b02a37;
+  font-size: .9rem;
+}
+
+.task-list .list-group-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+}
+
+.task-title {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task-title.completed {
+  color: #748094;
+  text-decoration: line-through;
+}
+
+.task-category { font-size: .75rem; }
+
+.about-section { background: #eaf1fc; }
+
+footer {
+  background: #173b70;
+  color: white;
+}
+
+.progress { height: 10px; }
+
+@media (max-width: 575.98px) {
+  .hero-section { padding: 58px 14px; }
+  .hero-section h1 { font-size: 2rem; }
+  .task-list .list-group-item { flex-wrap: wrap; }
+  }
